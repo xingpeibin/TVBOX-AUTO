@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T13:03:37.883Z",
+  "updatedAt": "2026-12-17T07:58:18.521Z",
   "results": [
     {
       "name": "FreeOK TVBox",
       "url": "https://api.freeob.com/tvbox/jiekou.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 15,
+      "elapsedMs": 33,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -18,7 +18,7 @@
       "url": "https://api.freeob.com/box/m.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 86,
+      "elapsedMs": 180,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -30,7 +30,7 @@
       "url": "https://pastebin.com/raw/sbPpDm9G",
       "ok": true,
       "status": 200,
-      "elapsedMs": 529,
+      "elapsedMs": 488,
       "contentType": "text/plain; charset=utf-8",
       "isJson": true,
       "hasSites": true,
@@ -42,7 +42,7 @@
       "url": "http://home.jundie.top:81/top98.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 764,
+      "elapsedMs": 777,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -50,23 +50,11 @@
       "size": 16543
     },
     {
-      "name": "高天流云 XYQ",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
-      "ok": false,
-      "status": 500,
-      "elapsedMs": 320,
-      "contentType": "text/html",
-      "isJson": false,
-      "hasSites": false,
-      "hasLives": false,
-      "size": 178
-    },
-    {
       "name": "tv.nxog.top",
       "url": "http://tv.nxog.top/m/",
       "ok": false,
       "status": 403,
-      "elapsedMs": 502,
+      "elapsedMs": 636,
       "contentType": "text/html",
       "isJson": false,
       "hasSites": false,
@@ -100,6 +88,12 @@
     {
       "name": "高天流云 JS",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "ok": false,
+      "error": "timeout"
+    },
+    {
+      "name": "高天流云 XYQ",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "ok": false,
       "error": "timeout"
     }
