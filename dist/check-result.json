@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T07:36:23.898Z",
+  "updatedAt": "2026-12-19T07:18:06.729Z",
   "results": [
     {
       "name": "FreeOK TVBox",
       "url": "https://api.freeob.com/tvbox/jiekou.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 59,
+      "elapsedMs": 61,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -18,7 +18,7 @@
       "url": "https://api.freeob.com/box/m.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 237,
+      "elapsedMs": 229,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -30,7 +30,7 @@
       "url": "https://pastebin.com/raw/sbPpDm9G",
       "ok": true,
       "status": 200,
-      "elapsedMs": 356,
+      "elapsedMs": 357,
       "contentType": "text/plain; charset=utf-8",
       "isJson": true,
       "hasSites": true,
@@ -42,7 +42,7 @@
       "url": "http://home.jundie.top:81/top98.json",
       "ok": true,
       "status": 200,
-      "elapsedMs": 1213,
+      "elapsedMs": 1829,
       "contentType": "application/json",
       "isJson": true,
       "hasSites": true,
@@ -50,46 +50,28 @@
       "size": 16543
     },
     {
-      "name": "高天流云 XYQ",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+      "name": "高天流云 0821",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
       "ok": false,
-      "status": 502,
-      "elapsedMs": 157,
+      "status": 500,
+      "elapsedMs": 551,
       "contentType": "text/html",
       "isJson": false,
       "hasSites": false,
       "hasLives": false,
-      "size": 157
+      "size": 178
     },
     {
       "name": "tv.nxog.top",
       "url": "http://tv.nxog.top/m/",
       "ok": false,
       "status": 403,
-      "elapsedMs": 563,
+      "elapsedMs": 594,
       "contentType": "text/html",
       "isJson": false,
       "hasSites": false,
       "hasLives": false,
       "size": 146
-    },
-    {
-      "name": "高天流云 JS",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "ok": false,
-      "status": 502,
-      "elapsedMs": 2200,
-      "contentType": "text/html",
-      "isJson": false,
-      "hasSites": false,
-      "hasLives": false,
-      "size": 157
-    },
-    {
-      "name": "高天流云 0821",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
-      "ok": false,
-      "error": "timeout"
     },
     {
       "name": "高天流云 PG 0825",
@@ -106,6 +88,18 @@
     {
       "name": "高天流云 FM 0827",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "name": "高天流云 JS",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "ok": false,
+      "error": "timeout"
+    },
+    {
+      "name": "高天流云 XYQ",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "ok": false,
       "error": "timeout"
     }
